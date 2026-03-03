@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Fitness Tracker</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="topbar glass">
+    <h1>💪 AI Fitness Tracker</h1>
+    <p>Track your fitness data with a cute & magnificent dashboard.</p>
+  </header>
+
+  <nav class="nav glass">
+    <a href="#users">Users</a>
+    <a href="#personal">Personal Info</a>
+    <a href="#diet">Diet Plans</a>
+    <a href="#workout">Workout Plans</a>
+    <a href="#sessions">Workout Sessions</a>
+    <a href="#health">Health Records</a>
+    <a href="#progress">Progress</a>
+    <a href="#chat">Chat</a>
+  </nav>
+
+  <main id="app"></main>
+
+  <template id="section-template">
+    <section class="entity-section glass" data-entity>
+      <div class="section-header">
+        <h2></h2>
+        <button class="toggle-btn">Toggle</button>
+      </div>
+      <div class="section-body">
+        <form class="entity-form"></form>
+        <p class="feedback" aria-live="polite"></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </template>
+
+  <section id="progress-chart-section" class="entity-section glass">
+    <h2>📈 Progress Visualization</h2>
+    <canvas id="progressChart"></canvas>
+  </section>
+
+  <script src="js/api.js"></script>
+  <script src="js/user.js"></script>
+  <script src="js/diet.js"></script>
+  <script src="js/workout.js"></script>
+  <script src="js/health.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>
